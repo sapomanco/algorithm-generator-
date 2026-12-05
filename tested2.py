@@ -1,43 +1,78 @@
-=== CONTEÚDO DO ARQUIVO .PT ===
-[OUTRO] config -> BertConfig: BertConfig {
-  "add_cross_attention": false,
-  "attention_probs_dropout_prob": 0.1,
-  "bos_token_id": null,
-  "classifier_dropout": null,
-  "eos_token_id": null,
-  "hidden_act": "gelu",
-  "hidden_dropout_prob": 0.1,
-  "hidden_size": 32,
-  "initializer_range": 0.02,
-  "intermediate_size": 64,
-  "is_decoder": false,
-  "layer_norm_eps": 1e-12,
-  "max_position_embeddings": 128,
-  "model_type": "bert",
-  "num_attention_heads": 2,
-  "num_hidden_layers": 2,
-  "pad_token_id": 0,
-  "problem_type": "single_label_classification",
-  "tie_word_embeddings": true,
-  "transformers_version": "5.26.0",
-  "type_vocab_size": 2,
-  "use_cache": true,
-  "vocab_size": 29794
-}
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from transformers import BertForSequenceClassification, AutoTokenizer
 
-[DICIONÁRIO] student_state_dict -> contém 41 itens
-    - bert.embeddings.word_embeddings.weight -> [29794, 32]
-    - bert.embeddings.position_embeddings.weight -> [128, 32]
-    - bert.embeddings.token_type_embeddings.weight -> [2, 32]
-    - bert.embeddings.LayerNorm.weight -> [32]
-    - bert.embeddings.LayerNorm.bias -> [32]
-    - bert.encoder.layer.0.attention.self.query.weight -> [32, 32]
-    - bert.encoder.layer.0.attention.self.query.bias -> [32]
-    - bert.encoder.layer.0.attention.self.key.weight -> [32, 32]
-    - bert.encoder.layer.0.attention.self.key.bias -> [32]
-    - bert.encoder.layer.0.attention.self.value.weight -> [32, 32]
-[OUTRO] mente_neuronios -> list: [{'vetor': tensor([ 0.0914,  0.2669, -0.0769, -0.2546,  0.0137,  0.0666, -0.0579, -0.0900,
-         0.0496, -0.0866, -0.1273,  0.1406, -0.0217, -0.1817,  0.0704,  0.2784,
-         0.0531, -0.2801, -0.3859,  0.2546,  0.0240,  0.0123, -0.0647,  0.1220,
-         0.4681,  0.0590,  0.1005, -0.2257, -0.0965, -0.2008, -0.0595,  0.1418]), 'valencia': tensor([0.3600, 0.6400])}]
-[OUTRO] limiar -> float: 0.82
+# =====================================================================
+# 1. DEFINIÇÃO DA CLASSE (Necessária para o Python entender a estrutura)
+# =====================================================================
+class MenteHibrida(nn.Module):
+    def __init__(self, nano_bert, device, limiar_reconhecimento=0.82):
+        super().__init__()
+        self.nano_bert = nano_bert.to(device)
+        self.device = device
+        self.limiar_reconhecimento = limiar_reconhecimento
+        self.neuronios = []
+
+    def _extrair_embedding(self, input_ids, attention_mask):
+        outputs = self.nano_bert(input_ids=input_ids, attention_mask=attention_mask, output_hidden_states=True)
+        cls_emb = outputs.hidden_states[-1][:, 0, :]
+        return F.normalize(cls_emb, p=2, dim=-1)
+
+    @torch.no_grad()
+    def prever_hibrido(self, input_ids, attention_mask, peso_memoria=0.45):
+        self.nano_bert.eval()
+        logits_puro = self.nano_bert(input_ids=input_ids, attention_mask=attention_mask).logits
+        probs_puro = F.softmax(logits_puro, dim=-1)
+
+        if len(self.neuronios) == 0:
+            return probs_puro.argmax(dim=-1).cpu().numpy()
+
+        embeddings = self._extrair_embedding(input_ids, attention_mask)
+        matriz_vetores = torch.stack([n['vetor'].to(self.device) for n in self.neuronios])
+        matriz_valencias = torch.stack([n['valencia'].to(self.device) for n in self.neuronios])
+
+        similaridades = torch.matmul(embeddings, matriz_vetores.T)
+        pesos_atencao = F.softmax(similaridades * 10.0, dim=-1)
+        probs_memoria = torch.matmul(pesos_atencao, matriz_valencias)
+
+        probs_final = ((1 - peso_memoria) * probs_puro) + (peso_memoria * probs_memoria)
+        return probs_final.argmax(dim=-1).cpu().numpy()
+
+# =====================================================================
+# 2. CARREGANDO O SEU ARQUIVO .PT
+# =====================================================================
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+nome_arquivo = "SEU_ARQUIVO.pt"  # <--- COLOQUE AQUI O NOME DO SEU .PT
+
+checkpoint = torch.load(nome_arquivo, map_location=device, weights_only=False)
+
+# Reconstrói o Nano-BERT com a config e os pesos exatos do arquivo
+student = BertForSequenceClassification(checkpoint["config"])
+student.load_state_dict(checkpoint["student_state_dict"])
+
+# Acopla a MenteHibrida e restaura os neurônios salvos
+mente = MenteHibrida(
+    nano_bert=student,
+    device=device,
+    limiar_reconhecimento=checkpoint["limiar"]
+)
+mente.neuronios = checkpoint["mente_neuronios"]
+
+print(f"Tudo carregado! Neurônios ativos na memória: {len(mente.neuronios)}")
+
+# =====================================================================
+# 3. TESTANDO UMA PREVISÃO NA PRÁTICA
+# =====================================================================
+tokenizer = AutoTokenizer.from_pretrained("neuralmind/bert-base-portuguese-cased")
+
+frases_teste = [
+    "O atendimento foi muito bom e rápido",
+    "Péssima experiência, não gostei"
+]
+
+inputs = tokenizer(frases_teste, return_tensors="pt", padding=True, truncation=True, max_length=128).to(device)
+resultados = mente.prever_hibrido(inputs["input_ids"], inputs["attention_mask"], peso_memoria=0.45)
+
+for frase, classe in zip(frases_teste, resultados):
+    print(f"Frase: '{frase}' -> Classe prevista: {classe}")
