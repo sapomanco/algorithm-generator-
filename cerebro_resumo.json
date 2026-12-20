@@ -1,0 +1,3050 @@
+{
+  "macros": {
+    "MACRO_1": [
+      "M_DADO_3",
+      "M_DADO_3",
+      "M_DADO_3"
+    ],
+    "MACRO_2": [
+      "M_DADO_4",
+      "M_DADO_4",
+      "M_DADO_4"
+    ],
+    "MACRO_3": [
+      "M_DADO_2",
+      "M_DADO_2",
+      "M_DADO_2"
+    ],
+    "MACRO_4": [
+      "M_DADO_1",
+      "M_DADO_1",
+      "M_DADO_3"
+    ],
+    "MACRO_5": [
+      "M_DADO_5",
+      "M_DADO_5",
+      "M_DADO_5"
+    ],
+    "MACRO_6": [
+      "M_DADO_2",
+      "M_DADO_2",
+      "M_DADO_4"
+    ],
+    "MACRO_7": [
+      "M_DADO_0",
+      "M_DADO_2",
+      "M_DADO_2"
+    ],
+    "MACRO_8": [
+      "M_DADO_4",
+      "M_DADO_4",
+      "M_DADO_2"
+    ],
+    "MACRO_9": [
+      "M_DADO_0",
+      "M_DADO_0",
+      "M_DADO_0"
+    ],
+    "MACRO_10": [
+      "M_DADO_5",
+      "M_DADO_5",
+      "M_DADO_2"
+    ]
+  },
+  "top_neuronios": [
+    {
+      "exemplo": "Eu adoro a seção de solo de guitarra, mas podemos torná-la ainda mais longa? Tal",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 8.526112023437502
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Fornecer uma análise aprofundada dos vários tipos de placas tectônicas presentes",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 42.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Esta descrição é realmente vívida e instigante. Eu adoraria ouvir mais sobre com",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 4.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Desenvolver uma campanha de saúde pública destinada a promover relacionamentos s",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 167.49374576256798
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode fornecer alguma informação adicional sobre a próxima adaptação de \"Mat",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.6865625000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.2358125000000002
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.8389277498659665
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 5.336124101562501
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 0.7205266383147452
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 0.7445316637590288
+        },
+        "M_DADO_2 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 0.702846956649608
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 0.9740953470514779
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 0.9413122384960939
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.9955156250000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Estou animado para começar a usar Tokio e Rayon em meu projeto. Você conhece alg",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.78
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.63375
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 1.9857549642729602
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_LIVRE_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Uau, esses edifícios góticos são simplesmente de tirar o fôlego! Você sabe quant",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.6367075000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 6.3367154687500005
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.3605094140625
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.270140625
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.2358125000000002
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.47875
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5": {
+          "forca": 1.47875
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.47875
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_LIVRE_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "É ótimo saber que outros países podem aprender com a experiência da Grã-Bretanha",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.78
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 141.8477403515625
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode fornecer uma análise histórica da música da banda e como seu som evolu",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 21.42558907858747
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_LIVRE_1 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_LIVRE_1 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode me mostrar como calibrar o sensor ou me dar instruções sobre como fazê",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9955156250000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 2.647654990656036
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.0713568951629369
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_LIVRE_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.2340147932245642
+        },
+        "M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode me contar mais sobre como o sistema de pontuação pode ser criado para ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_1": {
+          "forca": 0.63375
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.1692073646216972
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.1004966462441585
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_LIVRE_4": {
+          "forca": 1.2257781250000002
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 3.1778447631470037
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.9968470971262623
+        },
+        "M_DADO_5 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 0.9611875000000001
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Adoro aprender sobre novas músicas e artistas, especialmente quando se trata de ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9593818406250001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 7.989880014349354
+        },
+        "M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você consegue identificar algum caso em que MacArthur demonstrou pensamento não ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.4858413984375003
+        },
+        "M_DADO_1 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.3099042884612941
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.47875
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.4347030350478518
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 2.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Quais são alguns exemplos específicos de programas de orientação ou treinamento ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 7.900755468750001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_LIVRE_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode me fornecer alguns exemplos da poesia de Lequin que ilustrem essa cone",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.4925995710777615
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.4578649377921227
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.1416976047851566
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 4.573730130239259
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Esta é uma ótima história! Você pode adicionar mais detalhes sobre as situações ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 9.08375
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Todas essas sobremesas parecem incríveis, mas eu adoro doces. As sobremesas búlg",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.78
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.0685325958901
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 0.908559772288086
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 5.239133884327487
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.9936123384179687
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 0.9955156250000001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.8166660937500002
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode fornecer algum outro exemplo de conteúdo que resistiu ao teste do temp",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 2.4821875
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.28173296875
+        },
+        "M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 1.143390625
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.3218968750000002
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.3383926613281252
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.3497884765625001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.4178126995593425
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Sou um grande fã de Johnny Cash, então definitivamente terei que dar uma olhada ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.3927137500000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.365546914576404
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.63375
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 0.63375
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 0.5646976562500001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 0.477521377556006
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.4119375
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.6247718750000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.63375
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 0.63375
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 0.8344375000000002
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 2.0336875
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_LIVRE_0": {
+          "forca": 0.4119375
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.8344375000000002
+        },
+        "M_DADO_2 -> M_DADO_0": {
+          "forca": 0.63375
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.8344375000000002
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.5555108445608038
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 0.8344375000000002
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 0.6865625000000001
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.63375
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_4": {
+          "forca": 0.8344375000000002
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.63375
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 0.8344375000000002
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.788924665530529
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.63375
+        }
+      }
+    },
+    {
+      "exemplo": "Isso é realmente útil! Você também pode adicionar uma seção sobre como lidar com",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 5.124919478224132
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Aquela foi uma ótima visão geral do impacto das mídias sociais no ativismo. Você",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 119.80118894901331
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_0 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "É incrível o quanto a tecnologia avançou em apenas alguns anos. Mal posso espera",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.9295000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 0.9214804732021485
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.1090625
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.6865625000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 3.707038962890625
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 1.4920851562500002
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.1615584055664065
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 0.8687656250000002
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.3016432812500003
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 0.7544286423148062
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.47875
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 0.8402666796875001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.0779031250000002
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9299651101369709
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.1268177423242192
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_2": {
+          "forca": 1.1090625
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.0086489198271484
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.0938728649327945
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.07138078125
+        },
+        "M_DADO_4 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Estou animado para conferir essas marcas, mas também estou curioso sobre a faixa",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 9.400895945867306
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_0 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Sim, entendi. Mas e se eu simplesmente não me importar em encontrar meu propósit",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.6041750000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 4.12875
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 0.63375
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 0.7208906250000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.817009375
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9222151193014676
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.6807267187500001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.7208906250000001
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode sugerir algum recurso ou organização que possa ajudar os estudantes in",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 12.279388788671877
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Isso é realmente fascinante! Você conhece alguma empresa ou organização que este",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.4873526773117522
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 8.072296585206725
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Que estratégias um locutor pode usar para melhorar a pronúncia de palavras difíc",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 24.77375
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Obrigado pelas dicas úteis sobre como desenvolver um plano de gerenciamento de c",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 21.15175736882579
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Sim, é incrível como a música dele resistiu ao teste do tempo. Você já ouviu alg",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.4748647807109377
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.9859469909089881
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.7075678516309627
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.8201847265625001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 0.8575060242986894
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 4.05625
+        }
+      }
+    },
+    {
+      "exemplo": "É interessante ver como a religião continua a desempenhar um papel significativo",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 29.32305838437434
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_LIVRE_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Quais são alguns exemplos de colaborações ou projetos bem-sucedidos que surgiram",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 16.4375704536414
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_0 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Ouvi dizer que algumas companhias aéreas estão a limitar o número de passageiros",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.3218968750000002
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.130664493199153
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.1771565653994809
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_4": {
+          "forca": 1.1571710566406253
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_2": {
+          "forca": 1.3140977890625
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.0464413984375
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.0779031250000002
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 2.7351584170033743
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_1 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Escreva um poema lírico com imagens e metáforas vívidas que explore o papel esse",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_LIVRE_1": {
+          "forca": 0.6552114537490236
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 0.7006169279996886
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Escreva uma avaliação completa de um lanche saudável recentemente lançado, inclu",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0": {
+          "forca": 26.71277203125
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "A Proclamação de Emancipação pôs fim a todas as formas de escravidão nos Estados",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 16.50727644238219
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Ei, este artigo parece ótimo. Você pode adicionar mais informações sobre os tipo",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.0377392187500003
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.47875
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 1.47875
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_3": {
+          "forca": 1.2368478303498536
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 8.680934279388165
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Escreva um ensaio persuasivo sobre os benefícios de praticar a gratidão no local",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 5.5
+        },
+        "M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Desenvolva um aplicativo móvel que exiba informações meteorológicas atuais, prev",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 13.5
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Nossa, essas dicas são ótimas! Definitivamente vou usar uma pinça para melhor al",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.507
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 5.561701247543205
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.8692352201463983
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9611875000000001
+        }
+      }
+    },
+    {
+      "exemplo": "Discuta a eficácia, o custo e a disponibilidade de programas de tratamento de de",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 259.2
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode fornecer exemplos de empresas que implementaram com sucesso a metodolo",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 34.50789512380065
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Este aplicativo parece incrível! Você pode me dar alguns exemplos de tipos de ex",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 4.925000000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.4611832421875002
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "São ótimas sugestões! Fico feliz em saber que ainda posso fazer exercícios saudá",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.4300000000000002
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 137.775
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Como podemos encorajar mais pessoas a tornarem-se politicamente engajadas e ativ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 27.54137322625929
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Como é que a violência e a corrupção do cartel de droga do México influenciaram ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 31.909812500000005
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Uau, 13 Oscars é bastante impressionante! Qual filme de animação da Disney você ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 0.63375
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.63375
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.63375
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.6271748437500002
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.2753691414648438
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.6247718750000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.5423843750000001
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.63375
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.915009900390625
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 0.838319152734375
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.6865625000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        }
+      }
+    },
+    {
+      "exemplo": "Você pode me fornecer dicas sobre como usar com eficácia os cartões codificados ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.1448429687500001
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_3": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.143390625
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.0779031250000002
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.2539058040718218
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.2358125000000002
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_1": {
+          "forca": 1.2700200027926571
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.257101793090992
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.971896875
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 1.4283932812500002
+        },
+        "M_DADO_1 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.0268773127195012
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.28173296875
+        },
+        "M_DADO_1 -> M_DADO_5 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Quais são alguns símbolos e características notáveis ligados à deusa mesopotâmic",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 3.6810674390545923
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "\"Essas dicas são ótimas! Eu não tinha ideia de que o Google tinha tantos recurso",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5670789062500001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.2299767187500001
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_4": {
+          "forca": 1.4797009420400393
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.09564689004792
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 0.8436965192075159
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.63375
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_1": {
+          "forca": 1.291265625
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_5 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 0.9750000000000001
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.2358125000000002
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.0562500000000001
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    },
+    {
+      "exemplo": "Você também pode sugerir algumas opções de sobremesas que combinariam bem com o ",
+      "forca": 100.0,
+      "algoritmos": {
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 9.896325790600804
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_1 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_3 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_0 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_4 -> M_DADO_1": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_1 -> M_DADO_1 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_4 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_3 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_2 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_3 -> M_DADO_2 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_2 -> M_DADO_3": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_4 -> M_DADO_2": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_4 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_5 -> M_DADO_5 -> M_DADO_4": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_5 -> M_DADO_5": {
+          "forca": 1.5
+        },
+        "M_DADO_2 -> M_DADO_0 -> M_DADO_0": {
+          "forca": 1.5
+        }
+      }
+    }
+  ]
+}
